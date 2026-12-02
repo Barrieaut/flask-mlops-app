@@ -12,7 +12,7 @@ model = LinearRegression().fit(X_train, y_train)
 
 @app.route("/")
 def home():
-    return "<h3>MLOps Flask Prediction Service - Version 1.0</h3>"
+    return "<h3>MLOps Flask Prediction Service - Version 2.0 (Updated via CI/CD!)</h3>"
 
 
 @app.route("/predict", methods=["POST"])
